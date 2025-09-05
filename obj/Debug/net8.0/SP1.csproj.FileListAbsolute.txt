@@ -1,0 +1,14 @@
+C:\Users\Murad\Desktop\c#\lesson1\SP1\obj\Debug\net8.0\SP1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\Desktop\c#\lesson1\SP1\obj\Debug\net8.0\SP1.AssemblyInfoInputs.cache
+C:\Users\Murad\Desktop\c#\lesson1\SP1\obj\Debug\net8.0\SP1.AssemblyInfo.cs
+C:\Users\Murad\Desktop\c#\lesson1\SP1\obj\Debug\net8.0\SP1.csproj.CoreCompileInputs.cache
+C:\Users\Murad\Desktop\c#\lesson1\SP1\bin\Debug\net8.0\SP1.exe
+C:\Users\Murad\Desktop\c#\lesson1\SP1\bin\Debug\net8.0\SP1.deps.json
+C:\Users\Murad\Desktop\c#\lesson1\SP1\bin\Debug\net8.0\SP1.runtimeconfig.json
+C:\Users\Murad\Desktop\c#\lesson1\SP1\bin\Debug\net8.0\SP1.dll
+C:\Users\Murad\Desktop\c#\lesson1\SP1\bin\Debug\net8.0\SP1.pdb
+C:\Users\Murad\Desktop\c#\lesson1\SP1\obj\Debug\net8.0\SP1.dll
+C:\Users\Murad\Desktop\c#\lesson1\SP1\obj\Debug\net8.0\refint\SP1.dll
+C:\Users\Murad\Desktop\c#\lesson1\SP1\obj\Debug\net8.0\SP1.pdb
+C:\Users\Murad\Desktop\c#\lesson1\SP1\obj\Debug\net8.0\SP1.genruntimeconfig.cache
+C:\Users\Murad\Desktop\c#\lesson1\SP1\obj\Debug\net8.0\ref\SP1.dll
